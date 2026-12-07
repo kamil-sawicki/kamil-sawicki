@@ -14,7 +14,7 @@ Reported vulnerabilities, with severity scores and links to my write-ups:
 
 | Project | Finding | Score | Read more |
 | --- | --- | ---: | --- |
-| Linux KVM | Priority VLAN nesting causing 16-bit skb header offset wrap and out-of-bounds access | 8.4/10 | [CVE-2026-99805](https://lore.kernel.org/linux-cve-announce/2026112537-CVE-2026-99805-0d31@gregkh/) · [[1]](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=d3ff07f5acc573e5f72bf1c581bae5d05191ba61) · [[2]](https://git.kernel.org/pub/scm/linux/security/vulns.git/tree/cve/published/2026/CVE-2026-99805.mbox) · [[3]](https://linuxtastic.com/security/cve-2026-99805-linux-kernel-vlan-untag-depth/) |
+| Linux KVM | Priority VLAN nesting causing 16-bit skb header offset wrap and out-of-bounds access | 8.4/10 | [CVE-2026-99805](https://kamil-sawicki.github.io/posts/cve-2026-99805/) |
 | Microsoft Hyper-V | Denial of service in the VHD Miniport Driver | 7.1/10 | [CVE-2026-69384](https://kamil-sawicki.github.io/posts/cve-2026-69384/) |
 | ProxySQL | Heap buffer overflow reachable before authentication | 9.8/10 | [CVE-2026-48773](https://kamil-sawicki.github.io/posts/cve-2026-48773/) |
 | rclone | Missing authentication in remote control file serving | 9.8/10 | [CVE-2026-49980](https://kamil-sawicki.github.io/posts/cve-2026-49980/) |
@@ -34,4 +34,3 @@ Reported vulnerabilities, with severity scores and links to my write-ups:
 | Argo CD | Command injection through SSH repository proxy URLs | 8.8/10 | [CVE-2026-55797](https://kamil-sawicki.github.io/posts/cve-2026-55797/) |
 | cert-manager | ACME Challenge solver policy bypass and DNS credential misuse | 7.3/10 | [CVE-2026-62290](https://kamil-sawicki.github.io/posts/cve-2026-62290/) |
 | authentik | Missing authorization checks in Shared Signals Framework | 5.4/10 | [GHSA-hmrg-vpp4-gj88](https://kamil-sawicki.github.io/posts/ghsa-hmrg-vpp4-gj88/) |
-| nanomq | Heap Underflow in basic_authorize via Short Base64 Token |  7.5/10 | [GHSA-cgxg-fqq7-hqf9](https://github.com/nanomq/nanomq/security/advisories/GHSA-cgxg-fqq7-hqf9#event-1413812) |
