@@ -14,8 +14,6 @@ Reported vulnerabilities, with severity scores and links to my write-ups:
 
 | Project | Finding | Score | Read more |
 | --- | --- | --- | --- |
-| Microsoft Hyper-V | --- | --- | CVE-2026-118281 |
-| Microsoft Hyper-V | --- | --- | CVE-2026-122278 |
 | Linux KVM | Priority VLAN nesting causing 16-bit skb header offset wrap and out-of-bounds access | 8.4/10 | [CVE-2026-99805](https://kamil-sawicki.github.io/posts/cve-2026-99805/) |
 | Microsoft Hyper-V | Denial of service in the VHD Miniport Driver | 7.1/10 | [CVE-2026-69384](https://kamil-sawicki.github.io/posts/cve-2026-69384/) |
 | ProxySQL | Heap buffer overflow reachable before authentication | 9.8/10 | [CVE-2026-48773](https://kamil-sawicki.github.io/posts/cve-2026-48773/) |
